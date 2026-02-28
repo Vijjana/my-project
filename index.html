@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vijjana Sudhishna — Portfolio</title>
+
+  <!-- Elegant font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LANDING: Signature -->
+  <main id="landing">
+    <div class="signature-wrap">
+      <h1 class="signature">Vijjana<span class="sig-underline">a</span> Sudhishna</h1>
+      <p class="tagline">Frontend Developer — Crafting elegant experiences</p>
+      <button id="enterBtn" class="gold-btn">✨ Enter My World</button>
+    </div>
+  </main>
+
+  <!-- MAIN SITE -->
+  <div id="site" class="hidden">
+    <!-- Top nav minimal -->
+    <header class="site-header">
+      <div class="brand">
+        <svg class="crown" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path fill="currentColor" d="M12 2 9 8l-7-1 5 6-2 8 7-5 7 5-2-8 5-6-7 1z"/>
+        </svg>
+        <span class="brand-name">V.Sudhishna</span>
+      </div>
+      <nav class="site-nav">
+        <a href="#timeline">Journey</a>
+        <a href="#vault">Skills</a>
+        <a href="#projects">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="panel">
+      <h2 class="panel-title">About Me</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="circle"></div>
+          <h3>2021</h3>
+          <p>Started my IT journey and began learning programming fundamentals.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="circle"></div>
+          <h3>2022</h3>
+          <p>Dived deep into Frontend Development with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="circle"></div>
+          <h3>2023</h3>
+          <p>Worked on unique projects like Women’s Grievance Portal and Ride Booking App.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="circle"></div>
+          <h3>2024</h3>
+          <p>Strengthened skills in Java & DSA, exploring mobile app development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Golden Timeline -->
+    <section id="timeline" class="panel">
+      <h2 class="panel-title">My Journey</h2>
+      <div class="timeline-wrap">
+        <div class="timeline">
+          <div class="node">
+            <div class="node-circle">2021</div>
+            <div class="node-content">
+              <h3>Started Learning</h3>
+              <p>HTML, CSS basics — first static pages.</p>
+            </div>
+          </div>
+          <div class="node">
+            <div class="node-circle">2022</div>
+            <div class="node-content">
+              <h3>JavaScript & Projects</h3>
+              <p>Built interactive UI components and small apps.</p>
+            </div>
+          </div>
+          <div class="node">
+            <div class="node-circle">2023</div>
+            <div class="node-content">
+              <h3>Full-Stack Exposure</h3>
+              <p>Worked with PHP / MySQL — but prefer frontend.</p>
+            </div>
+          </div>
+          <div class="node">
+            <div class="node-circle">2024–25</div>
+            <div class="node-content">
+              <h3>Polished Frontend</h3>
+              <p>Advanced JS, UX polish, portfolio & polished projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Vault -->
+<section id="vault" class="panel">
+  <h2 class="panel-title">Skills Vault</h2>
+  <div class="vault-wrap">
+    <div class="vault-center">
+      <div class="vault-label">VAULT</div>
+      <div id="vaultDetail" class="vault-detail">Hover or click a skill</div>
+    </div>
+
+    <!-- Inner Orbit (Frontend & Design) -->
+    <div class="skill-orbit inner-orbit">
+      <div class="skill-item" data-skill="HTML" data-desc="Semantic HTML5, accessibility, responsive markup">HTML</div>
+      <div class="skill-item" data-skill="CSS" data-desc="Layouts, Flexbox, Grid, animations, theming">CSS</div>
+      <div class="skill-item" data-skill="JavaScript" data-desc="DOM, ES6+, asynchronous programming">JavaScript</div>
+      <div class="skill-item" data-skill="React" data-desc="Components, hooks, state & props (learning)">React</div>
+      <div class="skill-item" data-skill="Design" data-desc="UI polish, responsive design, attention to spacing">Design</div>
+    </div>
+
+    <!-- Outer Orbit (Backend, DB, Tools) -->
+    <div class="skill-orbit outer-orbit">
+      <div class="skill-item" data-skill="Java" data-desc="Core Java, OOP, collections, exception handling">Java</div>
+      <div class="skill-item" data-skill="Spring" data-desc="Dependency Injection, MVC, REST APIs">Spring</div>
+      <div class="skill-item" data-skill="Spring Boot" data-desc="Microservices, REST APIs, auto configuration">Spring Boot</div>
+      <div class="skill-item" data-skill="Hibernate" data-desc="ORM, JPA, database mapping, HQL">Hibernate</div>
+      <div class="skill-item" data-skill="Node.js" data-desc="Backend with Express.js, APIs, REST">Node.js</div>
+      <div class="skill-item" data-skill="MySQL" data-desc="Database queries, joins, optimization">MySQL</div>
+      <div class="skill-item" data-skill="MongoDB" data-desc="NoSQL, collections, aggregation">MongoDB</div>
+      <div class="skill-item" data-skill="Git" data-desc="Version control, branching, PRs">Git</div>
+      <div class="skill-item" data-skill="VS Code" data-desc="IDE setup, debugging, extensions">VS Code</div>
+      <div class="skill-item" data-skill="Postman" data-desc="API testing, automation, debugging REST APIs">Postman</div>
+      <div class="skill-item" data-skill="Docker" data-desc="Containerization basics, app deployment">Docker</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- Projects Gallery -->
+    <section id="projects" class="panel">
+      <h2 class="panel-title">Gallery</h2>
+      <div class="gallery">
+        <!-- Project 1 -->
+        <article class="frame">
+          <div class="frame-inner">
+            <div class="frame-image">
+              <img src="projects/project1.png" alt="Women's Grievance Portal">
+            </div>
+            <div class="frame-caption">
+              <h3>Women’s Grievance Portal</h3>
+              <p class="muted">HTML • CSS • JS</p>
+              <p class="short">Complaint tracking, mentor workflows — polished UI.</p>
+            </div>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="frame">
+          <div class="frame-inner">
+            <div class="frame-image">
+              <img src="projects/project2.png" alt="Ride Booking App">
+            </div>
+            <div class="frame-caption">
+              <h3>Ride Booking App</h3>
+              <p class="muted">HTML • JS • Maps</p>
+              <p class="short">Frontend-only booking UI, local storage, clean microinteractions.</p>
+            </div>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="frame">
+          <div class="frame-inner">
+            <div class="frame-image">
+              <img src="projects/project3.png" alt="FoodLoop App">
+            </div>
+            <div class="frame-caption">
+              <h3>FoodLoop App</h3>
+              <p class="muted">HTML • JS • Maps</p>
+              <p class="short">Vibrant UI/UX, food donation & tracking.</p>
+            </div>
+          </div>
+        </article>
+        <!-- Project 4 -->
+        <article class="frame">
+          <div class="frame-inner">
+            <div class="frame-image">
+              <img src="projects/project4.jpg" alt="VJITSecure App">
+            </div>
+            <div class="frame-caption">
+              <h3>VJITSecure App</h3>
+              <p class="muted">FLUTTER • Firebase • GoogleMaps API</p>
+              <p class="short">Smart campus security with real-time alerts and tracking.</p>
+            </div>
+          </div>
+        </article>
+        <!-- Project 5 -->
+    <article class="frame">
+      <div class="frame-inner">
+        <div class="frame-image">
+          <img src="projects/project5.png" alt="EduFlex">
+        </div>
+        <div class="frame-caption">
+          <h3>EduFlex Adaptive learning platform</h3>
+          <p class="muted">JS • Rest API • Firebase</p>
+          <p class="short">EduFlex is an adaptive learning app that personalizes courses and tracks student progress using a dynamic, interactive interface</p>
+        </div>
+      </div>
+    </article>
+
+          <!-- Project 6 -->
+    <article class="frame">
+      <div class="frame-inner">
+        <div class="frame-image">
+          <img src="projects/project6.png" alt="EduFlex">
+        </div>
+        <div class="frame-caption">
+          <h3>MindBoost App</h3>
+          <p class="muted">Chart.js • Rest API • Firebase</p>
+          <p class="short">MindBoost is a mental wellness app that helps users track habits, manage stress, and improve mindfulness through interactive tools and insights.</p>
+        </div>
+      </div>
+    </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="panel">
+      <h2 class="panel-title">Send a Golden Letter</h2>
+      <div class="scroll-wrap">
+        <div class="scroll-top">To: Vijjana Sudhishna</div>
+        <form id="contactForm" class="scroll-form">
+          <input id="name" type="text" placeholder="Your name" required>
+          <input id="email" type="email" placeholder="Your email" required>
+          <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+          <div class="seal-row">
+            <button type="submit" class="seal-btn">
+              <span class="wax">✉️</span>
+              <span class="seal-text">Seal & Send</span>
+            </button>
+          </div>
+        </form>
+        <div class="scroll-bottom">Message will be stored locally</div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-left">
+        <svg class="crown" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2 9 8l-7-1 5 6-2 8 7-5 7 5-2-8 5-6-7 1z"/></svg>
+        <span>Vijjana Sudhishna</span>
+      </div>
+      <div class="footer-right">
+        <a href="#" onclick="copyEmail(event)">Copy Email</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+

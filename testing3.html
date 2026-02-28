@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                background-color:black;
+            }
+            div{
+                height : 100px;
+                width :100px;
+                border-radius:4px;
+                border : 1px solid red;
+                background-color:rgb(159, 131, 111);
+                
+            }
+            .container
+            {
+                display:grid;
+                grid-template-columns:repeat(3,1fr);
+                gap:40px;
+            }
+            .container > div{
+                display:flex;
+                justify-content:center;
+                align-items: center;
+            }
+            #auto:hover
+            {
+                cursor:auto;
+                background-color : rgb(161, 121, 121);
+                transform : scale(1.1);
+                transition : transform 0.3s ease-in-out;
+                box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+                transition: box-shadow 0.3s ease-in-out;
+            }
+            #pointer:hover
+            {
+                cursor:pointer;
+                background-color:rgb(72, 56, 44);
+                transform : scale(1.1);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+                transition : box-shadow 0.3s ease-in-out;
+            }
+            #crosshair:hover
+            {
+                cursor:crosshair;
+                background-color:rgb(120, 92, 106);
+                transform : scale(1.1);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+                transition: box-shadow 0.3s ease-in-out;
+            }
+            #wait:hover
+            {
+                cursor:wait;
+                background-color:rgb(122, 103, 89);
+                transform : scale(1.1);
+                transition : transform 0.3s ease-in-out;
+                box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+                transition : box-shadow 0.3s ease-in-out;
+            }
+            #zoom-in:hover{
+                cursor:zoom-in;
+                background-color:rgb(72, 54, 63);
+                transform : scale(1.1);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+                transition: box-shadow 0.3s ease-in-out;
+            }
+            #not-allowed:hover{
+                cursor:not-allowed;
+                background-color:rgb(204, 182, 166);
+                transform : scale(1.1);
+                transition: transform 0.3s ease-in-out;
+                box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+                transition: box-shadow 0.3s ease-in-out;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class = "container">
+            <div id = "auto">Auto</div>
+            <div id = "pointer">Pointer</div>
+            <div id = "crosshair">CrossHair</div>
+            <div id = "wait">Wait</div>
+            <div id = "zoom-in">Zoom-In</div>
+            <div id = "not-allowed">Not-Allowed</div>
+        </div>
+    </body>
+</html>
